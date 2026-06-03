@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="addition_gamesim_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="addition_gamesim" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="255.501 ns"></ZoomEndTime>
+      <Cursor1Time time="0.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="245"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="14" />
+   <wvobject fp_name="/addition_gamesim/CLOCK" type="logic">
+      <obj_property name="ElementShortName">CLOCK</obj_property>
+      <obj_property name="ObjectShortName">CLOCK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/A" type="array">
+      <obj_property name="ElementShortName">A[3:0]</obj_property>
+      <obj_property name="ObjectShortName">A[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/B" type="array">
+      <obj_property name="ElementShortName">B[3:0]</obj_property>
+      <obj_property name="ObjectShortName">B[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/LOAD" type="logic">
+      <obj_property name="ElementShortName">LOAD</obj_property>
+      <obj_property name="ObjectShortName">LOAD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/RESET" type="logic">
+      <obj_property name="ElementShortName">RESET</obj_property>
+      <obj_property name="ObjectShortName">RESET</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/fsm/CHECK" type="logic">
+      <obj_property name="ElementShortName">CHECK</obj_property>
+      <obj_property name="ObjectShortName">CHECK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/fsm/PS" type="array">
+      <obj_property name="ElementShortName">PS[2:0]</obj_property>
+      <obj_property name="ObjectShortName">PS[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/fsm/NS" type="array">
+      <obj_property name="ElementShortName">NS[2:0]</obj_property>
+      <obj_property name="ObjectShortName">NS[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/fsm/display_mode" type="logic">
+      <obj_property name="ElementShortName">display_mode</obj_property>
+      <obj_property name="ObjectShortName">display_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/fsm/Z" type="logic">
+      <obj_property name="ElementShortName">Z</obj_property>
+      <obj_property name="ObjectShortName">Z</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/fsm/target" type="array">
+      <obj_property name="ElementShortName">target[3:0]</obj_property>
+      <obj_property name="ObjectShortName">target[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/input_check/CHECK" type="logic">
+      <obj_property name="ElementShortName">CHECK</obj_property>
+      <obj_property name="ObjectShortName">CHECK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/input_check/TARGET" type="array">
+      <obj_property name="ElementShortName">TARGET[3:0]</obj_property>
+      <obj_property name="ObjectShortName">TARGET[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/addition_gamesim/UUT/input_check/S" type="array">
+      <obj_property name="ElementShortName">S[3:0]</obj_property>
+      <obj_property name="ObjectShortName">S[3:0]</obj_property>
+   </wvobject>
+</wave_config>
